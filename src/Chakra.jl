@@ -279,9 +279,9 @@ end
 
 export hasa
 
-hasa(a::Union{Property,Symbol,String},c::Constituent,v) = geta(a,c) == v
-hasa(a::Union{Property,Symbol,String},x::Id,v,h::Union{Hierarchy,Module,Graph}) = geta(a,x,h) == v
-hasa(a::Union{Property,Symbol,String},x::Id,h::Union{Hierarchy,Module,Graph}) = geta(a,x,h) != none
+hasa(a::Union{Attribute,Symbol,String},c::Constituent,v) = geta(a,c) == v
+hasa(a::Union{Attribute,Symbol,String},x::Id,v,h::Union{Hierarchy,Module,Graph}) = geta(a,x,h) == v
+hasa(a::Union{Attribute,Symbol,String},x::Id,h::Union{Hierarchy,Module,Graph}) = geta(a,x,h) != none
 
 export hasp
 
